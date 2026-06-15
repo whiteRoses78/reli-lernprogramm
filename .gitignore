@@ -1,0 +1,12 @@
+# Urheberrechtlich geschuetzte Schulbuch-Fotos — NIEMALS veroeffentlichen
+*.jpg
+*.jpeg
+*.JPG
+*.JPEG
+
+# Lokale Tool- / Editor- / Secret-Dateien
+.claude/
+.DS_Store
+.env
+.env.local
+.mcp.json
