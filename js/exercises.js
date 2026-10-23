@@ -1845,7 +1845,7 @@ Exercises.renderOrdering = function(exercise, container, onComplete) {
       || exercise.items.length === 0) {
     const errDiv = document.createElement('div');
     errDiv.className = 'exercise-feedback incorrect';
-    errDiv.textContent = 'Diese Übung ist fehlerhaft konfiguriert (items und correctOrder muessen gleich lang sein).';
+    errDiv.textContent = 'Diese Übung ist fehlerhaft konfiguriert (items und correctOrder müssen gleich lang sein).';
     container.appendChild(errDiv);
     return;
   }
@@ -2018,7 +2018,7 @@ Exercises.renderReflection = function(exercise, container, onComplete) {
 
   var hint = document.createElement('p');
   hint.className = 'reflection-hint';
-  hint.textContent = 'Hier gibt es kein Richtig oder Falsch. Schreib auf, was du denkst – und begruende es.';
+  hint.textContent = 'Hier gibt es kein Richtig oder Falsch. Schreib auf, was du denkst – und begründe es.';
   wrapper.appendChild(hint);
 
   var textarea = document.createElement('textarea');
@@ -2049,7 +2049,7 @@ Exercises.renderReflection = function(exercise, container, onComplete) {
       var box = document.createElement('div');
       box.className = 'reflection-impulse';
       var lis = exercise.impulse.map(function(t) { return '<li>' + t + '</li>'; }).join('');
-      box.innerHTML = '<strong>Denkanstoesse – so denken andere darueber:</strong><ul>' + lis + '</ul>';
+      box.innerHTML = '<strong>Denkanstöße – so denken andere darüber:</strong><ul>' + lis + '</ul>';
       wrapper.appendChild(box);
     }
     // Optionaler Perspektivenwechsel
@@ -2081,7 +2081,7 @@ Exercises.renderReflection = function(exercise, container, onComplete) {
     saveAnswer(text);
     textarea.disabled = true;
     checkBtn.disabled = true;
-    feedbackEl.innerHTML = 'Danke fuer deine Antwort! Sie wurde gespeichert.';
+    feedbackEl.innerHTML = 'Danke für deine Antwort! Sie wurde gespeichert.';
     feedbackEl.className = 'exercise-feedback correct';
     feedbackEl.style.display = 'block';
     reveal();
